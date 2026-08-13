@@ -39,7 +39,8 @@ physics@1.0.0=https://github.com/MJDaws0n/novus-physics|main|
 
 # Net
 net=https://github.com/MJDaws0n/novus-net
-net:latest=1.0.6
+net:latest=1.0.7
+net@1.0.7=https://github.com/MJDaws0n/novus-net|main|e2414fb1c974847d5b4899eb721f4b03b1448f7c
 net@1.0.4=https://github.com/MJDaws0n/novus-net|main|
 net@1.0.3=https://github.com/MJDaws0n/novus-net|main|
 
